@@ -1,0 +1,29 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-listing",
+    "version": 3,
+    "addons": [
+      {
+        "category": "tool",
+        "description": "A placeholder App for testing DevPulse Apps: a sidebar panel, a workspace tab, a command and a background task.",
+        "devpulse": ">=0.0.1 <1.0.0",
+        "displayName": "Placeholder Sample App",
+        "id": "placeholder.sample-app",
+        "latestVersion": "0.2.0",
+        "publisher": {
+          "displayName": "Marketplace test placeholder",
+          "id": "placeholder"
+        }
+      }
+    ],
+    "section": "apps"
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:GeHOk5u7CE9cXksqLrsDKaV0On0ULwV4iG2AsQeZyZI",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgVeoLS4xWhH3KcEsZaA4inM7Xh+\nTyvR7XUZjeFg/Jh4sAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAg5i365H9LXe6qPB7wQZn0rsNyIuCAgV8W+sn7Tz4jfVmKk\nGqHX9eEHBCilZpwoxFCLA50POa0hKfdkPy+eJvDw==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}

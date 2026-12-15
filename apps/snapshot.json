@@ -1,0 +1,32 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-snapshot",
+    "version": 6,
+    "addons": {
+      "placeholder.parts-sample": {
+        "sha256": "aed97847106f5f166ad18379afe4c1cf643c655337d3b7043a44e787b42ba965",
+        "size": 5991,
+        "version": 1
+      },
+      "placeholder.sample-app": {
+        "sha256": "472c7a1fba0c715e9459f17e413d63ef8a7a2e129073d54a352794ecf34e1d7d",
+        "size": 14263,
+        "version": 4
+      }
+    },
+    "listing": {
+      "sha256": "346e7ddfa5fa107b7ec088738ca0795a4c0c8090c0cc33cb9e7d560d022c53db",
+      "size": 1542,
+      "version": 6
+    },
+    "section": "apps"
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:GeHOk5u7CE9cXksqLrsDKaV0On0ULwV4iG2AsQeZyZI",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgVeoLS4xWhH3KcEsZaA4inM7Xh+\nTyvR7XUZjeFg/Jh4sAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAY5xyNczV8y0XwXF0GYj72LvMDsq5oBslL0Tnt6iZeA/zYy\noLTxfOicSZ/hw9dZl/qSwMc6rKMRCJYC0d+nOrAw==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}

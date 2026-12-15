@@ -1,0 +1,28 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-revocations",
+    "version": 3,
+    "revocations": [
+      {
+        "packageId": "placeholder.counter",
+        "reason": "Test revocation: version 0.1.0 is withdrawn to check that DevPulse turns it off.",
+        "revokedAt": "2026-12-15T10:11:35Z",
+        "version": "0.1.0"
+      },
+      {
+        "packageId": "placeholder.counter",
+        "reason": "Test revocation: version 0.2.0 is withdrawn to check the notification.",
+        "revokedAt": "2026-12-15T10:11:35Z",
+        "version": "0.2.0"
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:TypnUA3L2DdHmyw1YCUS2KZBS4cdC1OdOhmiZ1VeMkM",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg3FjhjoXgLBmeBFYh+/9xNG2Vdj\ngO2TqeETzsCOXrnfcAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAlZvn8qAcJCXQQBnS5P2B1Gye3TzaD43VdFap/Go95erma7\nJBdoGwuPe6bN4eYW+q6EImdtAM1N9MKDqg9XGoDw==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}

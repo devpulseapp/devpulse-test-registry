@@ -1,0 +1,42 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-snapshot",
+    "version": 9,
+    "addons": {
+      "placeholder.ahead": {
+        "sha256": "244c24d2781779aba638bd87b5cf93cb0ed85ca4634a28f6761311fbecab453b",
+        "size": 3494,
+        "version": 1
+      },
+      "placeholder.counter": {
+        "sha256": "14406b1647a4800fb514f04cbaf7c207afbe1633f22f27baa844dcb044fb09df",
+        "size": 19690,
+        "version": 7
+      },
+      "placeholder.large": {
+        "sha256": "42cf86cd07e523c1181ce9156ffa5f7cd23c895118737a98e20599f8c0a9e328",
+        "size": 3503,
+        "version": 1
+      },
+      "placeholder.update-check": {
+        "sha256": "9f8c8219b27dc63c7e724a713dc6c896e0f04ff365467f84cd809f0cba47ef6f",
+        "size": 3486,
+        "version": 1
+      }
+    },
+    "listing": {
+      "sha256": "f2557ca210eec8a852dee4f3275beb23b17219aa3aca549f922e550452c527a4",
+      "size": 2421,
+      "version": 9
+    },
+    "section": "widgets"
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:+pzy5JRg/t1mxX7uzOqpzzBZMcXTruEsDDWFUtqvPck",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgQGIz/QF9Y0zpzncJ6KhOi12408\n937i13ImQZlyqCQZYAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAAWPY94iAS0wtT0aIO1r2P2S69sVmVWWpCknVCScuc7s2/7\nnHjWsP/7LFpcodHgHR2y3K9Ire+UfdawCwAncFAQ==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}

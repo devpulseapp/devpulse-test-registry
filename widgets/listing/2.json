@@ -1,0 +1,29 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-listing",
+    "version": 2,
+    "addons": [
+      {
+        "category": "tool",
+        "description": "A placeholder Widget for testing the DevPulse Marketplace: click to count.",
+        "devpulse": ">=0.0.1 <1.0.0",
+        "displayName": "Placeholder Counter",
+        "id": "placeholder.counter",
+        "latestVersion": "0.1.0",
+        "publisher": {
+          "displayName": "Marketplace test placeholder",
+          "id": "placeholder"
+        }
+      }
+    ],
+    "section": "widgets"
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:+pzy5JRg/t1mxX7uzOqpzzBZMcXTruEsDDWFUtqvPck",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgQGIz/QF9Y0zpzncJ6KhOi12408\n937i13ImQZlyqCQZYAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAVENP2x9c0PzJIoPTZtWnDpG9OD3xGi2OA1WCY/qM6M0OG2\nqTx5sp7OKL1VktXvn6ll5HoBF/Qe8QpigSiRZfAg==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}

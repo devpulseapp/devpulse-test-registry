@@ -1,0 +1,28 @@
+{
+  "signed": {
+    "registryId": "devpulse-test-3",
+    "schemaVersion": 1,
+    "type": "devpulse-registry-publishers",
+    "version": 2,
+    "publishers": [
+      {
+        "displayName": "Marketplace test placeholder",
+        "id": "placeholder",
+        "keys": [],
+        "sections": [
+          "widgets",
+          "analyzers",
+          "apps",
+          "themes"
+        ],
+        "status": "active"
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "keyId": "SHA256:TypnUA3L2DdHmyw1YCUS2KZBS4cdC1OdOhmiZ1VeMkM",
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg3FjhjoXgLBmeBFYh+/9xNG2Vdj\ngO2TqeETzsCOXrnfcAAAARZGV2cHVsc2UtcmVnaXN0cnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAqd6DHc2q2ZeiDx/HCgDYTebYGNVg6u8pj8/4fgjxca32Mf\nFpXtwwaJ4K4ai65w69rscLJdkOE/jPNJiwxIY8CQ==\n-----END SSH SIGNATURE-----\n"
+    }
+  ]
+}
